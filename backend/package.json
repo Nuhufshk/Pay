@@ -1,0 +1,13 @@
+{
+  "name": "pay-backend",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node index.cjs",
+    "dev": "node index.cjs"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  }
+}
